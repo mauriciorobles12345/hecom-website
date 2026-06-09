@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-avenir: 'Avenir Next', 'Avenir', 'Nunito Sans', sans-serif;
+    --accent: #E8533A;
+    --gold:   #F5A623;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--font-avenir);
+    background: #111111;
+    color: #E5E5E5;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-avenir);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+}
+
+/* MARQUEE */
+.marquee-track { display: flex; width: max-content; animation: marquee 32s linear infinite; }
+.marquee-track:hover { animation-play-state: paused; }
+@keyframes marquee {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* SHIMMER */
+.shimmer-card { position: relative; overflow: hidden; }
+.shimmer-card::after {
+  content: ""; position: absolute; top: 0; left: -100%; width: 55%; height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.04), transparent);
+  transform: skewX(-12deg);
+}
+.shimmer-card:hover::after { animation: shimmer-sweep 0.65s ease-out forwards; }
+@keyframes shimmer-sweep { 0% { left: -100%; } 100% { left: 200%; } }
+
+/* WHATSAPP */
+@keyframes wa-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(37,211,102,0.4); }
+  50%       { box-shadow: 0 0 0 14px rgba(37,211,102,0); }
+}
+.whatsapp-pulse { animation: wa-pulse 2.5s ease-in-out infinite; }
+
+/* SCROLLBAR */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #0D0D0D; }
+::-webkit-scrollbar-thumb { background: #E8533A; border-radius: 2px; }
+::selection { background: rgba(232,83,58,0.25); color: #fff; }

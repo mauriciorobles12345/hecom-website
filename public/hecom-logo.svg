@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 72" fill="none">
+  <!-- Bar 1: yellow, left, medium height - parallelogram with angled top -->
+  <polygon points="0,62 19,62 19,18 0,28" fill="#F5A623"/>
+  <!-- Bar 2: coral, tallest - parallelogram -->
+  <polygon points="22,62 41,62 41,4 22,14" fill="#E8533A"/>
+  <!-- Bar 3: coral, medium tall -->
+  <polygon points="44,62 63,62 63,12 44,22" fill="#E8533A"/>
+  <!-- Bar 4: yellow, right, shorter -->
+  <polygon points="66,62 85,62 85,26 66,36" fill="#F5A623"/>
+  <!-- HECOM text -->
+  <text x="98" y="50" font-family="'Georgia', serif" font-size="30" font-weight="700" fill="white" letter-spacing="3">HECOM</text>
+</svg>
